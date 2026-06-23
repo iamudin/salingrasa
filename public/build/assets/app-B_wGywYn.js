@@ -1,0 +1,1 @@
+document.addEventListener(`touchmove`,function(e){document.scrollingElement.scrollTop===0&&e.touches[0].clientY},{passive:!0}),document.addEventListener(`click`,function(e){e.target.closest(`.nav-item.active`)&&window.scrollTo({top:0,behavior:`smooth`})});
