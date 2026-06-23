@@ -1,0 +1,17 @@
+{
+  "name": "SalingRasa",
+  "short_name": "SalingRasa",
+  "description": "Media sosial berbasis empati. Kamu tidak sendirian.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#FFF0F5",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
